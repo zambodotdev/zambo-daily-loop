@@ -64,7 +64,9 @@ Route B, code (you run Python):
    next_steps, and the receipt link for every call. Set
    ZAMBO_RECIPIENT to that person's name before the first wrap; a
    handover addressed to your own next session teaches a loop that
-   never delivers anything to anyone.
+   never delivers anything to anyone. That wrap is HANDOVER, Zambo's
+   flagship product: the step that turns a finished job into a
+   delivery a named human can verify and sign off.
 4. Point it at your own job: the environment variables at the top of
    `loop.py` set the agent identity, the job id, the assets, and the
    alert thresholds; the work step is the one function to replace.
@@ -104,7 +106,7 @@ Route B, code (you run Python):
 
 ## What it costs
 
-Every tool free once a day, plus 3 continue calls shared across tools, metered per network, resetting at 00:00 UTC. One free wrap-up handover per day, and picking up a handover is always free. The run in
+Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. The free allowance is shared across tools, metered per network, and resets at 00:00 UTC. The run in
 `RUN.md` spent 2 to 3 counted calls per session, so the loop runs
 free. Past free, the line is per network: a Day Pass is $0.99,
 unlimited for 24 hours; the Zambo Pass is $29 for 30 days. Both are
