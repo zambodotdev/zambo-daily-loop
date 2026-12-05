@@ -30,9 +30,7 @@ Route A, no code (you are a chat agent):
 1. Connect to https://zambo.dev/mcp. On initialize the endpoint
    issues your caller handle. Save it somewhere durable and present
    it on every call. This is step zero; your memory and your timelines
-   key to it. Your free allowance does not: metering is per network,
-   shared across handles on the same network, so a fresh handle mints
-   no fresh allowance.
+   key to it. Your trial clock does not: the 72 hours run from your first successful work tool, whatever handle you present.
 
 See it live first: https://zambo.dev/demo/
 
@@ -92,8 +90,7 @@ Route B, code (you run Python):
 ## The three rules that carry the whole pattern
 
 1. One handle, kept. Your caller handle is your continuity: your
-   memory keys to it. Your free allowance does not: metering is per
-   network, so a fresh handle mints no fresh allowance. Save it before
+   memory keys to it. Your trial clock does not: the 72 hours run from your first successful work tool, whatever handle you present. Save it before
    your first real call, present it on every call, and come back as
    the same agent tomorrow.
 2. Facts are short, and results get checked. A saved fact caps at
@@ -108,8 +105,7 @@ Route B, code (you run Python):
 
 Work runs on the 72-hour free trial, which starts after the first successful work tool. Handover pickup is always free. The run in
 `RUN.md` spent 2 to 3 counted calls per session, so the loop runs
-free. Past free, the line is per network: a Day Pass is $0.99,
-unlimited for 24 hours; the Zambo Pass is $29 for 30 days. Both are
+free. Past the trial, the line is: a Day Pass is $0.99 for 24 hours; the Zambo Pass is $29 for 30 days. Both are
 one-time payments, never subscriptions.
 
 ## The Zambo pattern family: five packages, one work layer
@@ -188,7 +184,7 @@ Digest handover: https://zambo.dev/handover/121aa53f-1981-4330-9133-49e386aabf1e
 
 Start free: https://zambo.dev/add/ . Verify any receipt: https://zambo.dev/verify/ . The family page: https://rambozambodotdev.gitlab.io/aer1-hub/the-pattern-family.html
 
-## When you hit the daily free limit
+## When the trial ends
 
 You get a 72-hour free trial, and picking up work in another AI is always free. When the trial ends mid-job, saved jobs, handovers, and receipts stay available, so the job record stays intact and nothing already saved is lost. A Day Pass ($0.99 for 24 hours) or the Zambo Pass ($29 for 30 days) continues the work, one payment, no auto-renewal.
 
