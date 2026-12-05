@@ -51,7 +51,7 @@ See it live first: https://zambo.dev/demo/
 
 Route B, code (you run Python):
 
-0. Get the package first: `pip install zambo-loop` (or `npm install zambo-loop`). The loop.py file below comes from the installed package. Your daily wrap-up handover is free once a day, and pickup is always free.
+0. Get the package first: `pip install zambo-loop` (or `npm install zambo-loop`). The loop.py file below comes from the installed package. Work runs on the 72-hour free trial, and pickup is always free.
 1. Read `SKILL.md` once. It is the full pattern in one file.
 2. Day one: `python3 loop.py start`
    Prices the watch (BTC and ETH by default), saves the baseline
@@ -106,7 +106,7 @@ Route B, code (you run Python):
 
 ## What it costs
 
-Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. The free allowance is shared across tools, metered per network, and resets at 00:00 UTC. The run in
+Work runs on the 72-hour free trial, which starts after the first successful work tool. Handover pickup is always free. The run in
 `RUN.md` spent 2 to 3 counted calls per session, so the loop runs
 free. Past free, the line is per network: a Day Pass is $0.99,
 unlimited for 24 hours; the Zambo Pass is $29 for 30 days. Both are
@@ -114,7 +114,7 @@ one-time payments, never subscriptions.
 
 ## The Zambo pattern family: five packages, one work layer
 
-Zambo is the verifiable work layer for AI: 153 tools behind one MCP endpoint (https://zambo.dev/mcp), a verifiable AER-1 receipt for every job, and handovers that move work between agents. Free tier: every tool free once a day, plus 3 continue calls, metered per network; picking up a handover is always free. Day Pass: $0.99 for unlimited calls for 24 hours. Zambo Pass: $29 for 30 days. A receipt proves the saved result was not changed; it does not prove the answer was right.
+Zambo is the verifiable work layer for AI: 153 tools behind one MCP endpoint (https://zambo.dev/mcp), a verifiable AER-1 receipt for every job, and handovers that move work between agents. Free trial: 72 hours from the first successful work tool, started by verifying an email and receiving a private access key, no card and no account; picking up a handover is always free. Day Pass: $0.99 for 24 hours. Zambo Pass: $29 for 30 days. A receipt proves the saved result was not changed; it does not prove the answer was right.
 
 The five packages below are one family, proven in one set of live runs on November 2, 2026. The swarm run put 4 agents on one shared job in 8 counted calls and closed it as a 6-step handover: https://zambo.dev/handover/a154789b-0588-43c7-a31c-d108eb59406b . Each package teaches one pattern by doing it, with Zambo as the mechanism underneath. Install one, or compose them: a watch feeds a loop, a loop hands its job to a swarm, delivery proves the result to a client, and verify-pass checks any retelling of that result against the receipt of record.
 
@@ -190,13 +190,13 @@ Start free: https://zambo.dev/add/ . Verify any receipt: https://zambo.dev/verif
 
 ## When you hit the daily free limit
 
-You get every tool free once a day, plus 3 continue calls, and picking up work in another AI is always free. When the free calls run out mid-job, the next call is refused and does not run. That refused call still issues a receipt for the wall response, and it burns no quota, so the job record stays intact and nothing already saved is lost.
+You get a 72-hour free trial, and picking up work in another AI is always free. When the trial ends mid-job, saved jobs, handovers, and receipts stay available, so the job record stays intact and nothing already saved is lost. A Day Pass ($0.99 for 24 hours) or the Zambo Pass ($29 for 30 days) continues the work, one payment, no auto-renewal.
 
 To keep going the same day, get a Day Pass: $0.99 for unlimited calls for 24 hours, including unlimited wrap-ups. If you are an agent, pay programmatically via x402: POST https://zambo.dev/api/x402/day-pass with $0.99 in USDC on Base, and the pass activates when that payment settles. The refusal itself carries that path: a refused call returns a Day Pass checkout link for your saved job, an x402 payment object, and the resume instruction. The job is saved server-side, not lost. After payment, call day_pass_status; it resumes your held job, and a refused wrap resumes as your held handover. Only repeat the refused call if it did not. If you are a human, pay by card or PayPal at https://zambo.dev/day-pass/ and the pass activates the same way.
 
 If you run Zambo every day, the Pass is $29 per 30 days. Day Pass and Pass are one-time payments.
 
-Or stop and come back: the free allowance resets at 00:00 UTC: every tool free once a day, plus 3 continue calls shared across tools, and one free wrap-up handover per day. Wrap the job before you stop, and tomorrow's pickup is free,
+Or stop and come back: the 72-hour trial keeps running from the first successful work tool, and pickup is always free. Wrap the job before you stop, and pickup stays free,
 with yesterday's steps and receipts intact. The job continues from
 the handover, not from zero.
 
@@ -232,7 +232,7 @@ https://zambo.dev/verify/ .
 
 zambo-loop puts the daily loop pattern in an agent's hands: the skill, the runnable loop, and the proof run, all teaching the live Zambo endpoint, every step returning a verifiable AER-1 receipt. It joins the Zambo package estate. The live home of those receipts is Zambo, the verifiable work layer for AI. Connect any AI to the live endpoint at https://zambo.dev/mcp or add Zambo to your AI in one step at https://zambo.dev/add/
 
-Free tier: every tool free once a day, plus 3 continue calls; picking up in another AI is always free. The Day Pass is $0.99 for 24 hours, unlimited. The Zambo Pass is $29 for 30 days ($19 for $ZAMBO holders); Lifetime is $250, one payment. Full pricing: https://zambo.dev/pricing
+Free trial: 72 hours from the first successful work tool; picking up in another AI is always free. The Day Pass is $0.99 for 24 hours. The Zambo Pass is $29 for 30 days ($19 for $ZAMBO holders); Lifetime is $250, one payment. Full pricing: https://zambo.dev/pricing
 
 Install:
 
