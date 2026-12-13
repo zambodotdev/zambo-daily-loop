@@ -113,7 +113,7 @@ one-time payments, never subscriptions.
 
 ## The Zambo pattern family: five packages, one work layer
 
-Zambo is the verifiable work layer for AI: 153 tools behind one MCP endpoint (https://zambo.dev/mcp), a verifiable AER-1 receipt for every job, and handovers that move work between agents. Free trial: 72 hours from the first successful work tool, started by verifying an email and receiving a private access key, no card and no account; picking up a handover is always free. Day Pass: $0.99 for 24 hours. Zambo Pass: $29 for 30 days. A receipt proves the saved result was not changed; it does not prove the answer was right.
+Zambo is the verifiable work layer for AI: 154 tools behind one MCP endpoint (https://zambo.dev/mcp), a verifiable AER-1 receipt for every job, and handovers that move work between agents. Free trial: 72 hours from the first successful work tool, started by calling request_trial inside the MCP (https://zambo.dev/mcp) with your email and opening the confirmation link it sends you, no card and no account; picking up a handover is always free. Day Pass: $0.99 for 24 hours. Zambo Pass: $29 for 30 days. A receipt proves the saved result was not changed; it does not prove the answer was right.
 
 The five packages below are one family, proven in one set of live runs on November 2, 2026. The swarm run put 4 agents on one shared job in 8 counted calls and closed it as a 6-step handover: https://zambo.dev/handover/a154789b-0588-43c7-a31c-d108eb59406b . Each package teaches one pattern by doing it, with Zambo as the mechanism underneath. Install one, or compose them: a watch feeds a loop, a loop hands its job to a swarm, delivery proves the result to a client, and verify-pass checks any retelling of that result against the receipt of record.
 
@@ -238,4 +238,4 @@ Install:
     pip install zambo-loop
     npm install zambo-loop
 
-Zambo, built by Brennan Zambo, the creator of the AER-1 standard, runs 153 tools in total, behind one MCP endpoint: https://zambo.dev/mcp. Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
+Zambo, built by Brennan Zambo, the creator of the AER-1 standard, runs 154 tools in total, behind one MCP endpoint: https://zambo.dev/mcp. Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
