@@ -231,7 +231,7 @@ https://zambo.dev/verify/ .
 
 zambo-loop puts the daily loop pattern in an agent's hands: the skill, the runnable loop, and the proof run, all teaching the live Zambo endpoint, every step returning a verifiable AER-1 receipt. It joins the Zambo package estate. The live home of those receipts is Zambo, the verifiable work layer for AI. Connect any AI to the live endpoint at https://zambo.dev/mcp or add Zambo to your AI in one step at https://zambo.dev/add/
 
-Free trial: 72 hours from the first successful work tool; picking up in another AI is always free. The Day Pass is $0.99 for 24 hours. The Zambo Pass is $29 for 30 days ($19 for $ZAMBO holders); Lifetime is $250, one payment. Full pricing: https://zambo.dev/pricing
+Free trial: 72 hours from the first successful work tool; picking up in another AI is always free. The Day Pass is $0.99 for 24 hours. The Zambo Pass is $29 for 30 days; Lifetime is $250, one payment. Full pricing: https://zambo.dev/pricing
 
 Install:
 
